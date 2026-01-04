@@ -1,0 +1,113 @@
+body {
+    box-sizing: border-box;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.card {
+    width: 310px;
+    height: 420px;
+    position: relative;
+}
+
+.card-shade {
+    width: 310px;
+    height: 347px;
+    opacity: 80%;
+    border-radius: 16px;
+    overflow: hidden;
+    border: solid 1px black;
+    position: absolute;
+
+}
+
+.card-top {
+    width: 34px;
+    height: 30px;
+    border-radius: 6px;
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.brand img {
+    width: 65px;
+    gap: 20px;
+    padding-top:  8px;
+    padding-right: 6px;
+    padding-bottom: 8px;
+    padding-left: 150px;
+    gap: 10px;
+
+}
+
+.rating img {
+    width:82px;
+    height: 54px;
+    gap: 2px;
+}
+
+.card-content {
+    position: absolute;
+    bottom: 0;
+    z-index: 2;
+    padding: 16px;
+    width: 100%;
+}
+
+.card-content h2 {
+    margin-bottom: 10px;
+    margin-left: 195px;
+    color: white;
+
+}
+
+.info {
+    display:flex;
+    gap: 20px;
+    font-size: 18px;
+    margin-bottom: 1px;
+    margin-left: 60px;
+    color: white;
+}
+
+.info strong{
+
+}
+
+.card-bottom {
+    display: block;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 357px;
+    color: white;
+}
+
+span{
+    margin-right: 220px;
+}
+.price strong {
+    display: block;
+    font-size: 18px;
+    margin-right: 190px;
+    margin-bottom: -18px;
+}
+
+button {
+    margin-left: 164px;
+    width: 115px;
+    height: 36px;
+    background: transparent;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    border-radius: 10px;
+    padding-right: 31px;
+    padding-left: 31px;
+    gap: 10px;
+    cursor: pointer;
+}
